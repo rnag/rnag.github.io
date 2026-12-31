@@ -18,6 +18,8 @@ dev_to:
     - automation
     - selenium
     - productivity
+medium:
+  id: "9c6825247995"
 ---
 
 {% include tech-tips-head-notice.html %}

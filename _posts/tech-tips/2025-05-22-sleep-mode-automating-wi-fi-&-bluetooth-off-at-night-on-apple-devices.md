@@ -17,6 +17,8 @@ dev_to:
     - automation
     - productivity
     - health
+medium:
+  id: "5c1c129186ec"
 ---
 
 {% include tech-tips-head-notice.html %}

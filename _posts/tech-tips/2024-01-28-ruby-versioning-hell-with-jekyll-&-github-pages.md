@@ -17,6 +17,8 @@ dev_to:
   - jekyll
   - github
   - homebrew
+medium:
+  id: "fd2748bf4e1d"
 ---
 
 {% include tech-tips-head-notice.html %}

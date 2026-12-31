@@ -17,6 +17,8 @@ dev_to:
   - mac
   - express
   - node
+medium:
+  id: "90b50e7596fa"
 ---
 
 {% include tech-tips-head-notice.html %}

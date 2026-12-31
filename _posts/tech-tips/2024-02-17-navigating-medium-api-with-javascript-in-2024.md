@@ -17,6 +17,8 @@ dev_to:
   - graphql
   - javascript
   - webdev
+medium:
+  id: "2e73440c7fa0"
 ---
 
 {% include tech-tips-head-notice.html %}

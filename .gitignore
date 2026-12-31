@@ -9,3 +9,6 @@ _site
 .jekyll-metadata
 Gemfile.lock
 vendor
+
+# Publishing script
+node_modules
