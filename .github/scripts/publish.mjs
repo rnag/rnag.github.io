@@ -92,6 +92,61 @@ export function absoluteImageUrls(content) {
   );
 }
 
+const tableCells = (row) =>
+  row
+    .trim()
+    .replace(/^\||(?<!\\)\|$/g, '')
+    .split(/(?<!\\)\|/)
+    .map((cell) => cell.trim().replaceAll('\\|', '|'));
+
+/** One bullet per row: `- **first cell** (Header: value; ...): description` */
+function listItem(headers, row) {
+  const [label, ...values] = tableCells(row);
+  const names = headers.slice(1);
+  const description = /^(what it does|description|notes)$/i.test(names.at(-1) ?? '')
+    ? values[names.length - 1]
+    : null;
+  if (description !== null) names.pop();
+
+  const pairs = names.map((name, i) => values[i] && `${name}: ${values[i]}`).filter(Boolean);
+  let item = `- **${label}**`;
+  if (pairs.length === 1 && !description && headers.length === 2) item += `: ${values[0]}`;
+  else if (pairs.length) item += ` (${pairs.join('; ')})`;
+  return description ? `${item}: ${description}` : item;
+}
+
+/** Medium has no tables, so each one is rewritten as a bulleted list. */
+export function tablesToLists(content) {
+  const lines = content.split('\n');
+  const output = [];
+  let fence = null;
+
+  for (let i = 0; i < lines.length; i++) {
+    const marker = /^\s*(`{3,}|~{3,})/.exec(lines[i])?.[1];
+    if (marker) {
+      if (!fence) fence = marker;
+      else if (marker.startsWith(fence)) fence = null;
+    }
+
+    const isHeader =
+      !fence &&
+      lines[i].trim().startsWith('|') &&
+      /^\s*\|(\s*:?-+:?\s*\|)+\s*$/.test(lines[i + 1] ?? '');
+    if (!isHeader) {
+      output.push(lines[i]);
+      continue;
+    }
+
+    const headers = tableCells(lines[i]);
+    for (i += 2; lines[i]?.trim().startsWith('|'); i++) {
+      output.push(listItem(headers, lines[i]));
+    }
+    i--;
+  }
+
+  return output.join('\n');
+}
+
 export function renderContent(platform, filePath, { data, content }) {
   const date = new Date(path.basename(filePath).slice(0, 10)).toLocaleDateString('en-US', {
     timeZone: 'UTC',
@@ -106,7 +161,7 @@ export function renderContent(platform, filePath, { data, content }) {
 
   if (platform === 'medium') {
     const heading = [`# ${data.title}`, data.excerpt && `## ${data.excerpt}`].filter(Boolean);
-    body = [...heading, body].join('\n\n');
+    body = [...heading, tablesToLists(body)].join('\n\n');
     action = 'leave a few claps';
     follow = `[\`${MEDIUM_HANDLE}\`](https://medium.com/${MEDIUM_HANDLE})`;
   }

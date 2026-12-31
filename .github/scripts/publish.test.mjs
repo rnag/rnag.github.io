@@ -8,6 +8,7 @@ import {
   plan,
   renderContent,
   setFrontMatterValue,
+  tablesToLists,
 } from './publish.mjs';
 
 const FILE = '_posts/tech-tips/2025-09-04-my-post.md';
@@ -113,4 +114,23 @@ test('rejects tags Dev.to would refuse', () => {
   assert.equal(devtoTagError({ dev_to: { tags: ['a', 'b', 'c', 'd'] } }), null);
   assert.match(devtoTagError({ dev_to: { tags: ['a', 'b', 'c', 'd', 'e'] } }), /at most 4/);
   assert.match(devtoTagError({ dev_to: { tags: ['github-pages'] } }), /github-pages/);
+});
+
+test('turns tables into lists for Medium', () => {
+  const table = [
+    '| Setting | Indoor | Outdoor | What it does |',
+    '| ------- | ------ | :-----: | ------------ |',
+    '| Alerts  | Off    | On\\*   | Beeps \\| buzzes. |',
+    '| Tones   |        | On      |              |',
+  ].join('\n');
+  assert.equal(
+    tablesToLists(`Before\n\n${table}\n\nAfter`),
+    'Before\n\n- **Alerts** (Indoor: Off; Outdoor: On\\*): Beeps | buzzes.\n- **Tones** (Outdoor: On)\n\nAfter',
+  );
+  assert.equal(tablesToLists('| A | B |\n|---|---|\n| x | y |'), '- **x**: y');
+});
+
+test('leaves tables inside code blocks alone', () => {
+  const code = '```md\n| A | B |\n|---|---|\n| x | y |\n```';
+  assert.equal(tablesToLists(code), code);
 });

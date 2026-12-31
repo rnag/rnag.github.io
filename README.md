@@ -32,7 +32,7 @@ Pushing to `main` publishes new and edited posts in `_posts/tech-tips/`
 
 | Case | Dev.to | Medium |
 |---|---|---|
-| New post | published | created as a **draft** |
+| New post | published | created as a **draft**; tables become lists |
 | Edited post | updated in place | not updated (the API can't); edit by hand |
 | `TODO` excerpt or tags, or `published: false` | skipped | skipped |
 | `medium.skip: true` | no effect | skipped |
