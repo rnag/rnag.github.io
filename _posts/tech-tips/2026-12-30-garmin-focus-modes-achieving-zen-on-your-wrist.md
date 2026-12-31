@@ -12,11 +12,14 @@ tags: # up to 5, compatible with https://medium.com/explore-topics
   - wearables
   - technology
 dev_to:
+  id: 5420715
   tags: # up to 4, compatible with https://dev.to/tags
     - garmin
     - fitness
     - wearables
     - tutorial
+medium:
+  id: "5771707b809c"
 ---
 
 {% include tech-tips-head-notice.html %}
