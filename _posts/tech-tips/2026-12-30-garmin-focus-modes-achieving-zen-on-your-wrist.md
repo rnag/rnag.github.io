@@ -40,7 +40,7 @@ The watch can handle much of that automatically. Read on if you, too, wish to at
 
 Focus Modes let you customize your watch's behavior for different situations. Instead of repeatedly changing notifications, sounds, display settings, and other preferences, you can define profiles suited to different activities.
 
-I use two of them:
+I use 2 of them:
 
 - **Activity:** My default workout profile, optimized for OTF and other indoor workouts.
 - **Outdoors:** A custom activity focus for outdoor runs, cycling, walks, and hikes.
@@ -83,7 +83,7 @@ Garmin's [Focus Modes support guide](https://support.garmin.com/en-US/?faq=FJDLk
 
 ## 2. My Focus Mode settings
 
-Rather than make you read two enormous, nearly identical lists, here's a side-by-side comparison of my configurations and what each setting actually controls.
+Rather than make you read 2 enormous, nearly identical lists, here's a side-by-side comparison of my configurations and what each setting actually controls.
 
 ### General settings
 
@@ -137,7 +137,7 @@ These settings control spoken announcements rather than the underlying recording
 | Activity Alerts              | Off      | On                          | Speaks alerts configured for the activity itself.                                                                                    |
 | Cycling Safety Alerts        | On\*     | On                          | Speaks alerts from supported connected cycling safety equipment, such as compatible Varia sensors.                                   |
 
-> \*I currently have Cycling Safety Alerts enabled indoors, but without supported cycling safety sensors and with Audio Output off, it doesn't provide useful announcements. It isn't specifically an alert for the stationary bike at OTF.
+> `*` I currently have Cycling Safety Alerts enabled indoors, but without supported cycling safety sensors and with Audio Output off, it doesn't provide useful announcements. It isn't specifically an alert for the stationary bike at OTF.
 
 I want my coach to do the talking indoors. Outdoors, however, I appreciate hearing my pace and heart rate without repeatedly looking at my wrist.
 
@@ -162,7 +162,7 @@ If you'd rather enjoy the silence on an outdoor run, you can disable those annou
 | Storm Alert         | Off         | 4.0 mbar per 3 hr | Reacts to changes in barometric pressure that may indicate changing weather; it is not a weather forecast.                                                      |
 | Phone               | Off         | Off               | Suppresses alerts when the paired phone connects or disconnects via Bluetooth. It does not disconnect the phone.                                                |
 
-> \*These are values I experimented with, not recommended heart-rate thresholds. Garmin's [abnormal heart rate alerts](https://www8.garmin.com/manuals/webhelp/GUID-025D75CF-3445-49E1-8D81-1AA74AB4E00F/EN-US/GUID-F00E423A-165E-4557-91EE-DC2EDF737E79.html) are intended to trigger only after at least ten minutes of inactivity. They are not exercise safety alarms or medical diagnostic tools. If you want to receive alerts for crossing a training heart-rate range, configure the [activity-specific Heart Rate alert](https://www8.garmin.com/manuals/webhelp/GUID-025D75CF-3445-49E1-8D81-1AA74AB4E00F/EN-US/GUID-E9B4413D-28EB-4054-8622-5CCD3F4571D2.html) instead, where supported.
+> `*` These are values I experimented with, not recommended heart-rate thresholds. Garmin's [abnormal heart rate alerts](https://www8.garmin.com/manuals/webhelp/GUID-025D75CF-3445-49E1-8D81-1AA74AB4E00F/EN-US/GUID-F00E423A-165E-4557-91EE-DC2EDF737E79.html) are intended to trigger only after at least ten minutes of inactivity. They are not exercise safety alarms or medical diagnostic tools. If you want to receive alerts for crossing a training heart-rate range, configure the [activity-specific Heart Rate alert](https://www8.garmin.com/manuals/webhelp/GUID-025D75CF-3445-49E1-8D81-1AA74AB4E00F/EN-US/GUID-E9B4413D-28EB-4054-8622-5CCD3F4571D2.html) instead, where supported.
 
 Are _smart_ notifications really that smart? Surely, if they were, they'd know better than to interrupt me while I'm trying to survive an all-out on the treadmill. Nor do I get my kicks reading my Body Battery rundown when I'm sprinting at 15 mph. I have enough to think about, thank you very much.
 
@@ -170,7 +170,7 @@ Are _smart_ notifications really that smart? Surely, if they were, they'd know b
 
 As for Stress Alerts, a [Garmin representative](https://forums.garmin.com/sports-fitness/healthandwellness/f/venu-3-series/363143/stress-alerts-during-after-event) clarified that an "event" refers to a stressful period. It doesn't mean the end of an OTF class. I leave mine on After Event, but you can turn them off entirely if you prefer fewer interruptions.
 
-Rest Alerts? No rest for the wicked—or the owner of an OTF membership. And my goal during OTF is not to receive Goal Alerts.
+Rest Alerts? No rest for the wicked — or the owner of an OTF membership. And my goal during OTF is not to receive Goal Alerts.
 
 As for Storm Alerts, the only Tornado I'm ordinarily expecting indoors is an OTF Tornado workout template. Outdoors, though, I want whatever environmental awareness my watch can reasonably provide. Always check actual weather forecasts and conditions rather than relying on the barometer alert alone.
 
