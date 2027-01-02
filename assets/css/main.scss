@@ -7,20 +7,4 @@ search: false
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
-
-// Garmin Focus Modes screenshots: side by side (at their {: width="..."}) when
-// they are on consecutive lines, and one large image per row on phones.
-@media (min-width: 600px) {
-  .page__content p > img[src*="/garmin-focus-modes/"] {
-    display: inline-block;
-    margin: 0;
-    vertical-align: top;
-  }
-}
-
-@media (max-width: 599px) {
-  .page__content p > img[src*="/garmin-focus-modes/"] {
-    width: 80%;
-    margin-bottom: 0.5em;
-  }
-}
+@import "post-screenshots"; // shared by the light and dark stylesheets
