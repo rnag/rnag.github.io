@@ -57,6 +57,10 @@ From the watch face:
 2. Select **Watch Settings → Focus Modes**.
 3. Select **Activity** to customize the built-in workout mode.
 
+![Watch menu with Watch Settings highlighted](/assets/images/garmin-focus-modes/menu-watch-settings.png){: width="32%"}
+![Watch Settings menu with Focus Modes highlighted](/assets/images/garmin-focus-modes/menu-focus-modes.png){: width="32%"}
+![Focus Modes list with Activity highlighted under Activity Focus](/assets/images/garmin-focus-modes/menu-activity-focus.png){: width="32%"}
+
 To create the second profile:
 
 1. Return to **Focus Modes → Add**.
@@ -64,6 +68,9 @@ To create the second profile:
 3. Name it **Outdoors** and choose an icon and color.
 4. Configure your preferences and select **Done**.
 5. Open **Outdoors → Auto-Triggered** and select the activities that should activate it.
+
+![Add button below the Activity and Outdoors focus modes](/assets/images/garmin-focus-modes/add-focus-mode.png){: width="49%"}
+![Select Focus Type screen with the Activity option outlined](/assets/images/garmin-focus-modes/select-focus-type-activity.png){: width="49%"}
 
 My list includes:
 
@@ -76,6 +83,9 @@ My list includes:
 - eBike
 - Walk/Hike (a custom _one-stop_ activity I created for both walking and hiking)
 - Hike with Dog
+
+![Run, Run with Dog and Track Run checked, Treadmill left unchecked](/assets/images/garmin-focus-modes/auto-triggered-running.png){: width="49%"}
+![Walk / Hike and Hike with Dog checked under Outdoor](/assets/images/garmin-focus-modes/auto-triggered-outdoor.png){: width="49%"}
 
 Choose whichever profiles you actually use.
 
@@ -112,6 +122,8 @@ Here's the setup I now use:
 
 - **Activity → Satellites → Auto Select**
 - **Outdoors → Satellites → Use Default (Auto Select)**
+
+![Satellites set to Auto Select in the Activity focus settings](/assets/images/garmin-focus-modes/activity-satellites-auto-select.png){: width="50%"}
 
 The inherited setting is especially important for outdoor activities that aren't assigned to my custom Outdoors focus.
 
@@ -190,7 +202,21 @@ I like a quiet studio workout without sacrificing useful haptics. On an outdoor 
 
 **A haptic heads-up:** I currently leave Alert Vibration on in both modes and System Vibration off in my default Activity mode. Garmin doesn't spell out exactly which app-generated haptic events are affected, so if you're using Zone Theory or another third-party workout app, verify that important prompts still vibrate before relying on them. If a prompt is missing, try enabling System Vibration and test again.
 
-If Silent Mode prevents you from editing an audible alert setting, temporarily turn it off, set your preferences, then re-enable it if desired. Voice alerts and phone notifications have their own controls, so don't assume that Silent Mode alone covers everything.
+#### Turning off Alert Tones
+
+Zone Theory — and similar workout tracker apps on Connect IQ — might complain if **Alert Tones** is **ON** while **Do Not Disturb** is **OFF**. Turning on Do Not Disturb clears the warning too, but then you're back to enabling it before every class.
+
+![Zone Theory class screen warning: DND on or alert tones off](/assets/images/garmin-focus-modes/zone-theory-sound-warning.png){: width="50%"}
+
+On my watch, Silent Mode grays out **Alert Tones**. If Silent Mode prevents you from editing an audible alert setting, temporarily turn Silent Mode **OFF**, set your preferences, then re-enable it if desired. Voice alerts and phone notifications have their own controls, so don't assume that Silent Mode alone covers everything.
+
+![Sound & Vibe menu with the Alert Tones setting grayed out](/assets/images/garmin-focus-modes/alert-tones-grayed-out.png){: width="32%"}
+![Sound & Vibe menu with Silent Mode set to Off](/assets/images/garmin-focus-modes/silent-mode-off.png){: width="32%"}
+![Alert Tones screen with the Off option outlined](/assets/images/garmin-focus-modes/alert-tones-off.png){: width="32%"}
+
+Once **Alert Tones** is **OFF**, the warning — at least on Zone Theory — should disappear, like The Boy Who Lived donning his cloak of invisibility:
+
+![Zone Theory class screen with no warning](/assets/images/garmin-focus-modes/zone-theory-no-warning.png){: width="50%"}
 
 ### Display & Brightness
 
@@ -221,6 +247,8 @@ On my Forerunner 970, holding the upper-left **LIGHT** button opens the Controls
 - **Before an OTF workout:** Open Zone Theory, then check that the Activity focus is active. Start a recording and check again.
 - **Before an outdoor run:** Open the native Run activity and make sure Outdoors activates. Confirm satellite reception before starting.
 - **After finishing:** Make sure the workout-specific focus is no longer active and your usual settings return.
+
+![Controls menu showing Focus Mode: Activity](/assets/images/garmin-focus-modes/controls-menu-focus-mode.png){: width="50%"}
 
 If you're using Zone Theory, check that its own transition prompts and haptics still behave as intended. Suppressing Garmin's audio announcements is not the same thing as disabling every app-generated alert.
 
